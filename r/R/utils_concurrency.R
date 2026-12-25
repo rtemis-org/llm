@@ -1,5 +1,4 @@
 # Bounded input tasks. Each worker executes the existing generate/decide path.
-# spec: llm/parallel-batch#worker-execution
 
 .map_call <- function(
   f,

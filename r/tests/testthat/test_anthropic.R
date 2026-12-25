@@ -567,7 +567,6 @@ test_that("Anthropic request body falls back to config when overrides are NULL",
 
 
 # --- Model request rules ---------------------------------------------------------------------------
-# spec: llm/anthropic-adapter#request-shape
 
 # Sends one generate() call through the real builder, with the HTTP call
 # replaced; returns the request body as it goes on the wire, the request

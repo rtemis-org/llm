@@ -2,8 +2,6 @@
 # ::rtemis.llm::
 # 2026- EDG rtemis.org
 
-# spec: llm/console-chat
-
 # %% chat ----
 #' Chat with an LLM or Agent in the console
 #'

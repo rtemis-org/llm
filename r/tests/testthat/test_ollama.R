@@ -240,7 +240,6 @@ test_that("Ollama response parsing carries logprobs onto metadata", {
 
 
 # %% build_chat_request_body.OllamaConfig schema_in_prompt ----
-# spec: llm/ollama-schema-instructions#request
 ollama_schema_state <- function(system_prompt = "Extract.") {
   state <- InProcessAgentMemory()
   if (!is.null(system_prompt)) {

@@ -327,8 +327,7 @@ test_that("Apple agent completes a tool round trip against the bridge", {
 
 # %% Refusals in a batch ----
 test_that("llmapply and map record each refusal as a failed element", {
-  # The bridge refuses with HTTP 200, `content: null`, and `message.refusal`
-  # (spec: rtemis-afm/wire#response).
+  # The bridge refuses with HTTP 200, `content: null`, and `message.refusal`.
   httr2::local_mocked_responses(function(req) {
     prompt <- req[["body"]][["data"]][["messages"]][[2L]][["content"]]
     message <- if (grepl("refuse", prompt, fixed = TRUE)) {

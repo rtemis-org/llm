@@ -4,8 +4,7 @@
 
 # Decision models answer typed questions (a choice among named options, a noul:
 # how true a statement is) with a probability per option and write no text.
-# Ollama and OpenRouter serve them through the same `/v1/systemone` contract
-# (spec: llm/decision-models#classes-s7).
+# Ollama and OpenRouter serve them through the same `/v1/systemone` contract.
 
 # %% Constants ----
 OPENROUTER_URL_DEFAULT <- "https://openrouter.ai/api"

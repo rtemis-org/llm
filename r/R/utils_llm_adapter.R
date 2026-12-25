@@ -915,7 +915,7 @@ method(build_response_format, AnthropicConfig) <- function(
 #' Build Anthropic Chat Request Body
 #'
 #' Each field follows the request rules of the configured model; a value the model rejects aborts
-#' before the request (spec: llm/anthropic-adapter#request-shape).
+#' before the request.
 #'
 #' @param x AnthropicConfig: Anthropic configuration.
 #' @param state AgentMemory: Agent memory.

@@ -3,7 +3,7 @@
 # 2026- EDG rtemis.org
 
 # A decision model fills a closed Schema, or answers typed questions, with a
-# probability per option (spec: llm/decision-models#design). It is a sibling of
+# probability per option. It is a sibling of
 # `LLM`, not a subclass: it has no system prompt, no sampling options, no turns.
 
 # %% Question ----

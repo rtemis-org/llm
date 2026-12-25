@@ -1,6 +1,5 @@
 # utils_image.R
 # Image input: file checks, encoding, and per-backend wire shapes.
-# spec: llm/image-input
 
 # %% .image_media_type ----
 #' Detect an image's media type from its leading bytes

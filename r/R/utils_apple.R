@@ -1,7 +1,6 @@
 # Apple Foundation Models are reached through the rtemis-afm bridge, which serves
 # the on-device model over the OpenAI Chat Completions wire on loopback and adds
 # GET /health, whose body says whether chat can work and, if not, why.
-# Wire contract: ~/Code/spec/rtemis-afm/wire/spec.md
 
 # %% .apple_health_url() ----
 #' Derive the Bridge's Health URL

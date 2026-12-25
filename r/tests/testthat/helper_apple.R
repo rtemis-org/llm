@@ -13,7 +13,7 @@ skip_if_apple_unavailable <- function(base_url = apple_test_url) {
   )
 }
 
-# A /health body as rtemis-afm reports it (spec: rtemis-afm/wire#get-health).
+# A /health body as rtemis-afm reports it.
 apple_health_body <- function(
   availability = "available",
   reason = NULL,

@@ -1,7 +1,6 @@
 # test_image.R
 # ::rtemis.llm::
 # 2026- EDG rtemis.org
-# spec: llm/image-input
 
 fixture <- function(...) testthat::test_path("fixtures", ...)
 

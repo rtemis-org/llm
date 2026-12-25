@@ -6,7 +6,6 @@
 # The designs, the color pulse and the `rtemis.progress_spinner` option follow
 # rtemis.core's progress spinner, which has no public spinner-only API yet; this
 # may move there. Glyphs are escaped so the source stays ASCII.
-# spec: llm/console-chat#waiting
 
 # %% State and designs ----
 .spinner_state <- new.env(parent = emptyenv())

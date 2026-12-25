@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # %% Model request rules ----
-# spec: llm/anthropic-adapter#model-table
 # The rules follow the claude-api reference (Thinking & Effort table, Structured
 # Outputs, and the per-model migration sections) as of 2026-10-15.
 ANTHROPIC_FALLBACK_BETA_DEFAULT <- "server-side-fallback-2026-07-01"

@@ -23,7 +23,7 @@ ANTHROPIC_THINKING_MIN_BUDGET <- 1024L
 ANTHROPIC_EFFORT_LEVELS <- c("low", "medium", "high", "xhigh", "max")
 # rtemis-afm serves Apple's on-device model over the OpenAI wire on loopback; the
 # model id is fixed at "afm" so a stored configuration survives a macOS update
-# that renames the variant (spec: rtemis-afm/wire#get-v1models).
+# that renames the variant.
 APPLE_URL_DEFAULT <- "http://127.0.0.1:1977/v1"
 APPLE_MODEL_DEFAULT <- "afm"
 APPLE_TIMEOUT_DEFAULT <- 60
@@ -359,7 +359,7 @@ AppleConfig <- new_class(
     check_logical_scalar(validate_model, "validate_model")
     # The parent constructor validates the shared arguments; its own model
     # check is skipped because /health says why a model is unavailable and
-    # /v1/models does not (spec: llm/apple#health).
+    # /v1/models does not.
     config <- OpenAIConfig(
       model_name = model_name,
       temperature = temperature,
@@ -409,7 +409,7 @@ method(as_list, AppleConfig) <- function(x) {
 #'
 #' @description
 #' Anthropic Messages API configuration class. Requests follow the request rules of the model the
-#' config names (spec: llm/anthropic-adapter#model-table).
+#' config names.
 #'
 #' @author EDG
 #' @noRd

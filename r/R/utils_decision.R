@@ -5,8 +5,8 @@
 # The `/v1/systemone` wire, and the compiler that turns a Schema into the typed
 # questions that fill it. Both follow rtemis-harness (`decision.rs`,
 # `structured.rs`, `context.rs`) so a schema filled here and in rtemislive is
-# asked the same questions, in the same words, with the same thresholds
-# (spec: llm/decision-models#filling-a-schema). Question keys are the field
+# asked the same questions, in the same words, with the same thresholds.
+# Question keys are the field
 # names, so the questions read the same in `as_questions()` and on the wire.
 
 # %% Constants ----
